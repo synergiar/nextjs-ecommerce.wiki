@@ -3,7 +3,6 @@
 * [[Development Process]]
 * [[Issue Tracking]]
   * [[Issues Triaging]]
-  * [[Performance Issues]]
   * [[Community Issue Tracking]]
   * [[Keybinding Issues]]
   * [[Native Crash Issues]]
